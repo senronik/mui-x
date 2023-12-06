@@ -1,7 +1,6 @@
 # The best pattern to follow is ignoring editor files in a global .gitignore configuration file.
 # However, in order to prevent issues, editor files are ignored here.
 .idea
-.vscode
 
 __diff_output__
 .DS_STORE
@@ -22,3 +21,7 @@ size-snapshot.json
 performance-snapshot.json
 .github/styles/Google
 .github/styles/write-good
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
