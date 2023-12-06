@@ -2,7 +2,7 @@
   "version": "7.0.0-alpha.3",
   "private": true,
   "scripts": {
-    "start": "yarn && yarn docs:dev",
+    "start": "node init && yarn && yarn docs:dev",
     "docs:dev": "yarn workspace docs dev",
     "docs:start": "yarn workspace docs start",
     "docs:create-playground": "yarn workspace docs create-playground",
@@ -50,7 +50,7 @@
     "test:argos": "node ./scripts/pushArgos.mjs",
     "typescript": "lerna run --no-bail --parallel typescript",
     "typescript:ci": "lerna run --concurrency 3 --no-bail --no-sort typescript",
-    "build:codesandbox": "yarn release:build",
+    "build:codesandbox": "node init && yarn release:build",
     "install:codesandbox": "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 yarn install --ignore-engines",
     "release:changelog": "node scripts/releaseChangelog.mjs",
     "release:version": "lerna version --exact --no-changelog --no-push --no-git-tag-version --no-private",
