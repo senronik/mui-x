@@ -19,6 +19,6 @@
   },
   "main": "src/index.tsx",
   "scripts": {
-    "start": "react-scripts start"
+    "start": "node init && react-scripts start"
   }
 }
